@@ -1,0 +1,6 @@
+version: 2
+models:
+  - name: stg_bdef_agg
+    columns:
+      - name: region
+        tests: [not_null]

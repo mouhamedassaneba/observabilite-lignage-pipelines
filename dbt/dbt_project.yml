@@ -1,0 +1,4 @@
+name: bdef
+version: "1.0"
+profile: bdef
+model-paths: ["models"]

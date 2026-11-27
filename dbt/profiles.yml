@@ -1,0 +1,12 @@
+bdef:
+  target: dev
+  outputs:
+    dev:
+      type: postgres
+      host: "{{ env_var('WH_HOST', 'warehouse') }}"
+      user: wh
+      password: wh
+      port: 5432
+      dbname: wh
+      schema: analytics
+      threads: 2
