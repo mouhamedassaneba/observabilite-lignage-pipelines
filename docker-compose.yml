@@ -1,0 +1,46 @@
+# Prototype : Airflow + dbt Core + Spark + Marquez (OpenLineage)
+services:
+  marquez-db:
+    image: postgres:14
+    environment: {POSTGRES_USER: marquez, POSTGRES_PASSWORD: marquez, POSTGRES_DB: marquez}
+    volumes: [marquez-db:/var/lib/postgresql/data]
+  marquez:
+    image: marquezproject/marquez:latest
+    depends_on: [marquez-db]
+    ports: ["5000:5000", "5001:5001"]
+    environment:
+      MARQUEZ_PORT: 5000
+      MARQUEZ_ADMIN_PORT: 5001
+      POSTGRES_HOST: marquez-db
+      POSTGRES_PORT: 5432
+      POSTGRES_DB: marquez
+      POSTGRES_USER: marquez
+      POSTGRES_PASSWORD: marquez
+  marquez-web:
+    image: marquezproject/marquez-web:latest
+    depends_on: [marquez]
+    ports: ["3000:3000"]
+    environment: {MARQUEZ_HOST: marquez, MARQUEZ_PORT: 5000, WEB_PORT: 3000}
+  warehouse:
+    image: postgres:14
+    environment: {POSTGRES_USER: wh, POSTGRES_PASSWORD: wh, POSTGRES_DB: wh}
+    ports: ["5433:5432"]
+  airflow:
+    build: .
+    depends_on: [warehouse, marquez]
+    ports: ["8081:8080"]
+    command: standalone
+    environment:
+      AIRFLOW__CORE__LOAD_EXAMPLES: "false"
+      AIRFLOW__OPENLINEAGE__TRANSPORT: '{"type": "http", "url": "http://marquez:5000", "endpoint": "api/v1/lineage"}'
+      AIRFLOW__OPENLINEAGE__NAMESPACE: bdef
+      OPENLINEAGE_URL: http://marquez:5000
+      OPENLINEAGE_NAMESPACE: bdef
+      WH_HOST: warehouse
+    volumes:
+      - ./dags:/opt/airflow/dags
+      - ./spark:/opt/airflow/spark
+      - ./dbt:/opt/airflow/dbt
+      - ./data:/opt/airflow/data
+volumes:
+  marquez-db:
