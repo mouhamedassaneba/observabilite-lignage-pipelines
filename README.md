@@ -18,5 +18,6 @@ Mémoire M2 IA (DIT) — Mouhamed Assane BA. Pile : Airflow + dbt Core + Spark �
 - `detector/mad.py` détecteur MAD (k=3, fenêtre 8 semaines, démarrage à froid 3 phases)
 - `scripts/inject_incidents.py` incidents I01–I04 (extrait du catalogue)
 
-## Statut honnête
-Les parties Python (détecteur, injecteur, vérificateur) sont testées. La pile Docker n'a **pas encore été lancée de bout en bout** : à faire sur ta machine avant l'envoi, puis capturer l'écran du graphe de lignage dans Marquez pour le chapitre III.
+## Statut
+
+Le prototype a été exécuté de bout en bout sur Windows avec Docker Desktop : le DAG Airflow `pipeline_bdef` (ingestion, Spark, dbt) s'exécute avec succès, et les événements OpenLineage arrivent dans Marquez (namespace `bdef`). Les parties Python (détecteur, injecteur, vérificateur) sont couvertes par des tests (`pytest -q tests`).
