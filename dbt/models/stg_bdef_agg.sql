@@ -1,1 +1,1 @@
-select region, lot_date, n, total from raw.bdef_agg
+select region, lot_date, n, total from {{ source('raw', 'bdef_agg') }}
