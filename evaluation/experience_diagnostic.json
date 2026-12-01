@@ -1,0 +1,122 @@
+{
+ "par_incident": {
+  "I01": {
+   "alerte": "R1",
+   "cause": "A1",
+   "profondeur": 1,
+   "sans_noeuds": 12.7,
+   "avec_noeuds": 1,
+   "sans_ms": 225.25728999826242,
+   "avec_ms": 83.41845499962801
+  },
+  "I02": {
+   "alerte": "C1",
+   "cause": "A2",
+   "profondeur": 3,
+   "sans_noeuds": 12.15,
+   "avec_noeuds": 5,
+   "sans_ms": 207.18899499770487,
+   "avec_ms": 152.27351499852375
+  },
+  "I03": {
+   "alerte": "R1",
+   "cause": "F1",
+   "profondeur": 2,
+   "sans_noeuds": 11.3,
+   "avec_noeuds": 2,
+   "sans_ms": 199.3294150008296,
+   "avec_ms": 97.51611500105355
+  },
+  "I04": {
+   "alerte": "N1",
+   "cause": "S1",
+   "profondeur": 3,
+   "sans_noeuds": 13.8,
+   "avec_noeuds": 4,
+   "sans_ms": 244.362310001452,
+   "avec_ms": 139.04345500195632
+  },
+  "I05": {
+   "alerte": "S1",
+   "cause": "F2",
+   "profondeur": 3,
+   "sans_noeuds": 11.2,
+   "avec_noeuds": 5,
+   "sans_ms": 184.6061299998837,
+   "avec_ms": 158.73300999883213
+  },
+  "I06": {
+   "alerte": "C1",
+   "cause": "F1",
+   "profondeur": 4,
+   "sans_noeuds": 11.95,
+   "avec_noeuds": 6,
+   "sans_ms": 203.3936800005904,
+   "avec_ms": 182.34497999874293
+  },
+  "I07": {
+   "alerte": "N2",
+   "cause": "S2",
+   "profondeur": 3,
+   "sans_noeuds": 13.5,
+   "avec_noeuds": 4,
+   "sans_ms": 221.74198499997146,
+   "avec_ms": 134.01288500099326
+  },
+  "I08": {
+   "alerte": "C2",
+   "cause": "F3",
+   "profondeur": 4,
+   "sans_noeuds": 13.35,
+   "avec_noeuds": 4,
+   "sans_ms": 235.77521500119474,
+   "avec_ms": 125.00396500036004
+  },
+  "I09": {
+   "alerte": "R2",
+   "cause": "F2",
+   "profondeur": 2,
+   "sans_noeuds": 10.4,
+   "avec_noeuds": 2,
+   "sans_ms": 163.6141900002258,
+   "avec_ms": 80.21384000167018
+  },
+  "I10": {
+   "alerte": "N1",
+   "cause": "G1",
+   "profondeur": 1,
+   "sans_noeuds": 13.6,
+   "avec_noeuds": 1,
+   "sans_ms": 246.42845500129624,
+   "avec_ms": 85.31326999946032
+  },
+  "I11": {
+   "alerte": "M1",
+   "cause": "I1",
+   "profondeur": 1,
+   "sans_noeuds": 11.95,
+   "avec_noeuds": 1,
+   "sans_ms": 124.4275450015266,
+   "avec_ms": 65.16179500249564
+  },
+  "I12": {
+   "alerte": "N2",
+   "cause": "S2",
+   "profondeur": 3,
+   "sans_noeuds": 12.4,
+   "avec_noeuds": 4,
+   "sans_ms": 149.14345500146737,
+   "avec_ms": 113.01929500041297
+  }
+ },
+ "mediane": {
+  "sans_noeuds": 12.275,
+  "avec_noeuds": 4.0,
+  "sans_ms": 205.29133749914763,
+  "avec_ms": 119.0116300003865
+ },
+ "reps": 20,
+ "mode": "marquez",
+ "reduction_noeuds_pct": 67.41344195519348,
+ "reduction_temps_pct": 42.02793383774382
+}
