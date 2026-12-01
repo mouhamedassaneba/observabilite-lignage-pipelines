@@ -1,0 +1,94 @@
+{
+ "volume:0.05": {
+  "rappel": 0.006666666666666666,
+  "fa_par_run": 0.2
+ },
+ "volume:0.1": {
+  "rappel": 0.06999999999999999,
+  "fa_par_run": 0.25
+ },
+ "volume:0.2": {
+  "rappel": 0.5633333333333332,
+  "fa_par_run": 0.15
+ },
+ "volume:0.3": {
+  "rappel": 0.95,
+  "fa_par_run": 0.15
+ },
+ "volume:0.5": {
+  "rappel": 0.9966666666666667,
+  "fa_par_run": 0.15
+ },
+ "fraicheur:15": {
+  "rappel": 0.0,
+  "fa_par_run": 0.0
+ },
+ "fraicheur:30": {
+  "rappel": 0.0,
+  "fa_par_run": 0.0
+ },
+ "fraicheur:60": {
+  "rappel": 0.4833333333333333,
+  "fa_par_run": 0.0
+ },
+ "fraicheur:120": {
+  "rappel": 1.0,
+  "fa_par_run": 0.0
+ },
+ "fraicheur:360": {
+  "rappel": 1.0,
+  "fa_par_run": 0.0
+ },
+ "fraicheur_plancher30:15": {
+  "rappel": 0.0,
+  "fa_par_run": 0.0
+ },
+ "fraicheur_plancher30:30": {
+  "rappel": 0.0,
+  "fa_par_run": 0.0
+ },
+ "fraicheur_plancher30:60": {
+  "rappel": 0.0,
+  "fa_par_run": 0.0
+ },
+ "fraicheur_plancher30:120": {
+  "rappel": 0.7599999999999999,
+  "fa_par_run": 0.0
+ },
+ "fraicheur_plancher30:360": {
+  "rappel": 1.0,
+  "fa_par_run": 0.0
+ },
+ "null:0.02": {
+  "rappel": 0.0,
+  "fa_par_run": 0.0
+ },
+ "null:0.05": {
+  "rappel": 1.0,
+  "fa_par_run": 0.0
+ },
+ "null:0.1": {
+  "rappel": 1.0,
+  "fa_par_run": 0.0
+ },
+ "null:0.2": {
+  "rappel": 1.0,
+  "fa_par_run": 0.0
+ },
+ "echelle:1.2": {
+  "rappel": 0.06,
+  "fa_par_run": 0.9
+ },
+ "echelle:1.5": {
+  "rappel": 0.08,
+  "fa_par_run": 0.85
+ },
+ "echelle:2": {
+  "rappel": 0.12,
+  "fa_par_run": 0.7
+ },
+ "echelle:10": {
+  "rappel": 0.7166666666666667,
+  "fa_par_run": 0.6
+ }
+}
