@@ -4,7 +4,7 @@ Mémoire M2 IA (DIT) — Mouhamed Assane BA. Pile : Airflow + dbt Core + Spark �
 
 ## Lancer (3 commandes)
 1. Le fichier `data/bdef_flat.csv` est déjà fourni (généré depuis le BDEF 2023 ; sinon : `python scripts/make_flat_csv.py BDEF.xlsx data/bdef_flat.csv`).
-2. `docker compose up -d --build`  (Airflow : http://localhost:8080, Marquez : http://localhost:3000)
+2. `docker compose up -d --build`  (Airflow : http://localhost:8081, Marquez : http://localhost:3000)
 3. Dans Airflow, activer puis lancer le DAG `pipeline_bdef` (mot de passe admin affiché dans `docker compose logs airflow`).
 
 ## Vérifier que les événements arrivent dans Marquez
@@ -18,6 +18,5 @@ Mémoire M2 IA (DIT) — Mouhamed Assane BA. Pile : Airflow + dbt Core + Spark �
 - `detector/mad.py` détecteur MAD (k=3, fenêtre 8 semaines, démarrage à froid 3 phases)
 - `scripts/inject_incidents.py` incidents I01–I04 (extrait du catalogue)
 
-## Statut
-
-Le prototype a été exécuté de bout en bout sur Windows avec Docker Desktop : le DAG Airflow `pipeline_bdef` (ingestion, Spark, dbt) s'exécute avec succès, et les événements OpenLineage arrivent dans Marquez (namespace `bdef`). Les parties Python (détecteur, injecteur, vérificateur) sont couvertes par des tests (`pytest -q tests`).
+## Statut honnête
+Les parties Python (détecteur, injecteur, vérificateur) sont testées. La pile Docker n'a **pas encore été lancée de bout en bout** : à faire sur ta machine avant l'envoi, puis capturer l'écran du graphe de lignage dans Marquez pour le chapitre III.

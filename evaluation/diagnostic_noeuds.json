@@ -1,0 +1,108 @@
+{
+ "par_incident": {
+  "I01": {
+   "alerte": "R1",
+   "cause": "A1",
+   "profondeur": 1,
+   "sans": 12.2055,
+   "tables": 1,
+   "colonnes": 1
+  },
+  "I02": {
+   "alerte": "C1",
+   "cause": "A2",
+   "profondeur": 3,
+   "sans": 12.0055,
+   "tables": 4.563,
+   "colonnes": 3
+  },
+  "I03": {
+   "alerte": "R1",
+   "cause": "F1",
+   "profondeur": 2,
+   "sans": 11.9075,
+   "tables": 2,
+   "colonnes": 2
+  },
+  "I04": {
+   "alerte": "N1",
+   "cause": "S1",
+   "profondeur": 3,
+   "sans": 12.3815,
+   "tables": 3.76,
+   "colonnes": 3
+  },
+  "I05": {
+   "alerte": "S1",
+   "cause": "F2",
+   "profondeur": 3,
+   "sans": 11.967,
+   "tables": 5.044,
+   "colonnes": 3
+  },
+  "I06": {
+   "alerte": "C1",
+   "cause": "F1",
+   "profondeur": 4,
+   "sans": 11.927,
+   "tables": 6.0595,
+   "colonnes": 4
+  },
+  "I07": {
+   "alerte": "N2",
+   "cause": "S2",
+   "profondeur": 3,
+   "sans": 12.687,
+   "tables": 3.7525,
+   "colonnes": 3
+  },
+  "I08": {
+   "alerte": "C2",
+   "cause": "F3",
+   "profondeur": 4,
+   "sans": 12.0965,
+   "tables": 4,
+   "colonnes": 4
+  },
+  "I09": {
+   "alerte": "R2",
+   "cause": "F2",
+   "profondeur": 2,
+   "sans": 11.8605,
+   "tables": 2,
+   "colonnes": 2
+  },
+  "I10": {
+   "alerte": "N1",
+   "cause": "G1",
+   "profondeur": 1,
+   "sans": 6.8135,
+   "tables": 2.049,
+   "colonnes": 1
+  },
+  "I11": {
+   "alerte": "M1",
+   "cause": "I1",
+   "profondeur": 1,
+   "sans": 1,
+   "tables": 1,
+   "colonnes": 1
+  },
+  "I12": {
+   "alerte": "N2",
+   "cause": "S2",
+   "profondeur": 3,
+   "sans": 12.699,
+   "tables": 3.738,
+   "colonnes": 3
+  }
+ },
+ "mediane": {
+  "sans": 11.98625,
+  "tables": 3.74525,
+  "colonnes": 3.0
+ },
+ "noeuds": 24,
+ "reduction_tables_pct": 68.75378037334445,
+ "reduction_colonnes_pct": 74.97132130566274
+}
